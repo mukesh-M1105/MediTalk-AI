@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MediTalk AI | Voice Healthcare Assistant</title>
+
+<style>
+:root {
+  --primary: #00e5ff;
+  --secondary: #00ff9d;
+  --dark: #0b1d26;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #081821, #0b2b3a);
+  color: white;
+  scroll-behavior: smooth;
+}
+
+/* Section Styling */
+section {
+  min-height: 100vh;
+  padding: 80px 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  animation: fadeUp 1.2s ease forwards;
+}
+
+/* Headings */
+h1 {
+  font-size: 3.5rem;
+  color: var(--primary);
+  text-shadow: 0 0 20px rgba(0,229,255,0.4);
+}
+
+h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: var(--secondary);
+}
+
+p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  max-width: 900px;
+}
+
+/* Glow Card */
+.card {
+  background: rgba(255,255,255,0.06);
+  border-radius: 20px;
+  padding: 30px;
+  margin-top: 30px;
+  box-shadow: 0 0 30px rgba(0,255,200,0.15);
+  transition: transform 0.4s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+/* Feature Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+/* Buttons */
+.btn {
+  margin-top: 40px;
+  padding: 15px 40px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 50px;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: black;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(0,255,200,0.6);
+}
+
+/* Animations */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Floating Mic */
+.mic {
+  font-size: 4rem;
+  animation: float 2.5s infinite ease-in-out;
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Slide 1 -->
+<section>
+  <div class="mic">🎤</div>
+  <h1>MediTalk AI</h1>
+  <p>Voice-Driven Healthcare Assistant for Elderly & Visually Impaired</p>
+</section>
+
+<!-- Slide 2 -->
+<section>
+  <h2>🚨 Problem Statement</h2>
+  <div class="card">
+    <p>
+      Millions of elderly, visually impaired, and rural users struggle to access
+      basic healthcare due to language barriers, low digital literacy, and poor internet.
+    </p>
+  </div>
+</section>
+
+<!-- Slide 3 -->
+<section>
+  <h2>💡 Our Solution</h2>
+  <div class="card">
+    <p>
+      MediTalk AI provides instant, voice-based medical guidance using
+      Tamil and English — even in low or no internet conditions.
+    </p>
+  </div>
+</section>
+
+<!-- Slide 4 -->
+<section>
+  <h2>⚙️ Key Features</h2>
+  <div class="grid">
+    <div class="card">🎙 Voice-Driven Interaction</div>
+    <div class="card">🌐 Offline Support</div>
+    <div class="card">🗣 Tamil & English Support</div>
+    <div class="card">⏰ Smart Health Reminders</div>
+    <div class="card">🏥 Nearby Hospital Finder</div>
+  </div>
+</section>
+
+<!-- Slide 5 -->
+<section>
+  <h2>☁️ Google Technologies Used</h2>
+  <div class="grid">
+    <div class="card">Google Speech-to-Text</div>
+    <div class="card">Google NLP</div>
+    <div class="card">Google Text-to-Speech</div>
+    <div class="card">Google Maps API</div>
+    <div class="card">Firebase</div>
+    <div class="card">Google Cloud Platform</div>
+  </div>
+</section>
+
+<!-- Slide 6 -->
+<section>
+  <h2>🚀 Future Enhancements</h2>
+  <div class="card">
+    <p>
+      • AI Health Prediction<br>
+      • Wearable Device Integration<br>
+      • Telemedicine & Doctor Support<br>
+      • Emergency SOS System<br>
+      • More Indian Languages
+    </p>
+  </div>
+
+  <button class="btn">Thank You ❤️</button>
+</section>
+
+</body>
+</html>
